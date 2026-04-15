@@ -1,0 +1,119 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Building Characteristics - Building Energy Analysis</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Building Characteristics</h1>
+      <p>Enter your building details for energy analysis</p>
+    </header>
+
+    <div class="container">
+      <form id="building-form" class="improvements-form">
+        <!-- Card: Building Name -->
+        <div class="card">
+          <div class="form-group">
+            <label for="building-name">Building Name:</label>
+            <input
+              type="text"
+              id="building-name"
+              name="buildingName"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Card: Climate -->
+        <div class="card">
+          <div class="form-group">
+            <label for="climate">Climate:</label>
+            <select id="climate" name="climate" required>
+              <option value="">Select Climate</option>
+              <option value="TEMPERATE">Temperate</option>
+              <option value="TROPICAL">Tropical</option>
+              <option value="DRY_ARID_SEMIARID">Dry Arid/Semiarid</option>
+              <option value="CONTINENTAL">Continental</option>
+              <option value="POLAR_ALPINE">Polar/Alpine</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Card: Floor Area -->
+        <div class="card">
+          <div class="form-group">
+            <label for="floor-area">Floor Area (sq ft):</label>
+            <input
+              type="number"
+              id="floor-area"
+              name="floorArea"
+              min="1"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Card: Building Type -->
+        <div class="card">
+          <div class="form-group">
+            <label for="building-type">Building Type:</label>
+            <select id="building-type" name="buildingType" required>
+              <option value="">Select Building Type</option>
+              <option value="RESIDENTIAL">Residential</option>
+              <option value="OFFICE">Office</option>
+              <option value="HOTEL">Hotel</option>
+              <option value="GOVERNMENTAL">Governmental</option>
+              <option value="SCHOOL">School</option>
+              <option value="HOSPITAL">Hospital</option>
+              <option value="RETAIL">Retail</option>
+              <option value="AGED_CARE">Aged Care</option>
+              <option value="INDUSTRIAL">Industrial</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Card: Envelope -->
+        <div class="card">
+          <div class="form-group">
+            <label for="envelope">Building Envelope:</label>
+            <select id="envelope" name="envelope" required>
+              <option value="">Select Envelope Type</option>
+              <option value="HIGH_MASS">High Mass</option>
+              <option value="LOW_MASS">Low Mass</option>
+              <option value="GLAZED">Glazed</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Card: Air Conditioning -->
+        <div class="card">
+          <div class="form-group">
+            <label for="air-conditioned">
+              <input
+                type="checkbox"
+                id="air-conditioned"
+                name="airConditioned"
+              />
+              Air Conditioned
+            </label>
+          </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-group">
+          <a href="index.html" class="button">Back to Home</a>
+          <button type="submit" id="next-button" class="button">Next ></button>
+        </div>
+      </form>
+    </div>
+
+    <footer>
+      <p>&copy; Western Sydney University. All rights reserved.</p>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+    
+  </body>
+</html>

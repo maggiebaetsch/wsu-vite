@@ -1,0 +1,226 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Improvements</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Building Improvements</h1>
+      <p>Provide improvement details before analysis.</p>
+    </header>
+
+    <div class="container">
+      <form id="improvementsForm" class="improvements-form">
+        <!-- Roof -->
+        <div class="card">
+          <h2>Roof Insulation</h2>
+          <div class="form-group">
+            <label for="roofType">Type</label>
+            <select id="roofType" name="roofType" required>
+              <option value="">Select Material:</option>
+              <option value="XPS">XPS</option>
+              <option value="Rockwool">Rockwool</option>
+              <option value="Sheepwool">Sheepwool</option>
+              <option value="Cork">Cork</option>
+              <option value="Cladding">Cladding</option>
+              <option value="WoodChips">Wood Chips</option>
+              <option value="Cellulose">Cellulose</option>
+              <option value="SprayFoam">Polyurethane Spray Foam</option>
+              <option value="PET">PET</option>
+              <option value="Glasswool">Glasswool</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="roofThickness">Thickness (mm)</label>
+            <input
+              type="number"
+              id="roofThickness"
+              name="roofThickness"
+              min="0"
+              step="1"
+              max="5"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="roofRValue">U-value</label>
+            <input
+              type="number"
+              id="roofRValue"
+              name="roofRValue"
+              min="0"
+              step="0.01"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Wall -->
+        <div class="card">
+          <h2>Wall Insulation</h2>
+          <div class="form-group">
+            <label for="wallType">Type</label>
+            <select id="wallType" name="wallType" required>
+              <option value="">Select Material:</option>
+              <option value="XPS">XPS</option>
+              <option value="Rockwool">Rockwool</option>
+              <option value="Sheepwool">Sheepwool</option>
+              <option value="Cork">Cork</option>
+              <option value="Cladding">Cladding</option>
+              <option value="WoodChips">Wood Chips</option>
+              <option value="Cellulose">Cellulose</option>
+              <option value="SprayFoam">Polyurethane Spray Foam</option>
+              <option value="PET">PET</option>
+              <option value="Glasswool">Glasswool</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="wallThickness">Thickness</label>
+            <input
+              type="number"
+              id="wallThickness"
+              name="wallThickness"
+              min="0"
+              step="1"
+              max="5"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="wallRValue">R-value</label>
+            <input
+              type="number"
+              id="wallRValue"
+              name="wallRValue"
+              min="0"
+              step="0.01"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Windows -->
+        <div class="card">
+          <h2>Window</h2>
+          <div class="form-group">
+            <label for="windowArea">Window Area (sq ft)</label>
+            <input
+              type="number"
+              id="windowArea"
+              name="windowArea"
+              min="0"
+              step="0.01"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="glazingType">Glazing Type</label>
+            <select id="glazingType" name="glazingType" required>
+              <option value="">Select:</option>
+              <option value="sg">Single Glazed</option>
+              <option value="dg">Double Glazed</option>
+              <option value="tg">Triple Glazed</option>
+              <option value="low-esg">Low-E Single Glazed</option>
+              <option value="low-edg">Low-E Double Glazed</option>
+              <option value="low-etg">Low-E Triple Glazed</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="glazingRValue">U-value</label>
+            <input
+              type="number"
+              id="glazingRValue"
+              name="glazingRValue"
+              min="0"
+              step="0.01"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="shgc">SHGC</label>
+            <input
+              type="number"
+              id="shgc"
+              name="shgc"
+              min="0"
+              max="1"
+              step="0.01"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Orientation -->
+        <div class="card">
+          <h2>Orientation</h2>
+          <div class="form-group">
+            <label for="orientation">Orientation</label>
+            <select id="orientation" name="orientation" required>
+              <option value="north">North</option>
+              <option value="east">East</option>
+              <option value="south">South</option>
+              <option value="west">West</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Occupancy -->
+        <div class="card">
+          <h2>Occupancy</h2>
+          <div class="form-group">
+            <label for="occupancy">Average Occupancy</label>
+            <input
+              type="number"
+              id="occupancy"
+              name="occupancy"
+              min="0"
+              step="1"
+              required
+            />
+          </div>
+        </div>
+
+        <!-- Window Shading -->
+        <div class="card">
+          <h2>Window Shading</h2>
+          <div class="form-group">
+            <label for="shading">Shading Type</label>
+            <select id="shading" name="shading" required>
+              <option value="venetian">Venetian Blinds</option>
+              <option value="roller">Roller Blinds</option>
+              <option value="drapes">Drapes</option>
+              <option value="shaderolls">Shade Rolls</option>
+              <option value="shutters">External Shutters</option>
+              <option value="awnings">Awnings</option>
+              <option value="louvres">Louvres</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>
+              <select name="isExternal">
+                <option value="true">External</option>
+                <option value="false">Internal</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-group">
+          <a href="parameters.html" class="button">Back</a>
+          <button type="submit" class="button">Save & View Results</button>
+        </div>
+      </form>
+    </div>
+
+    <footer>
+      <p>&copy; Western Sydney University. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="/src/improvements.js"></script>
+  </body>
+</html>
